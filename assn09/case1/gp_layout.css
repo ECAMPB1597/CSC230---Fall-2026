@@ -62,4 +62,30 @@ body > footer {
 	Tablet and Desktop Devices: Greater than 480 pixels
    ===================================================
 */
-@import url("gp_designs.css");
+@media only screen and (max-width: 481-px) {
+   nav.horizontal ul {
+      display: flex;
+      flex-flow: row nowrap;
+      height: 40px;
+   }
+
+   nav.horizontal ul li {
+      flex: 1 1 auto;
+   }
+
+   img.size1 {
+      width: 100%;
+   }
+
+   img.size2 {
+      width: 60%;
+   }
+
+   img.size3 {
+      width: 40%;
+   }
+
+   img.size4 {
+      width: 30%;
+   }
+}
