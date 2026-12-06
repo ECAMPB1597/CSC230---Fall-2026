@@ -2,12 +2,16 @@
  
 /* Body Styles */
 body {
-    background-color: indianred; 
+    background-color: #D45F5F;
+    color: black;
 }
 html, button, input, select, textarea {
 	font-family: serif;
     color: black;
-/* hyperlinks*/
+}
+
+    /* hyperlinks*/
+
     a {
 	color:#7C7B6F;
 }
