@@ -46,14 +46,20 @@ col.dataCols {
    width: 19%;
 }
 
+/* Table Header Styles */
+
 thead, thead tr {
    height: 60px;
 }
 
+thead tr:first-of-type th:first-of-type {
+   font-size: 2em;
+}
 
-/* Table Header Styles */
-
-
+thead tr:first-of-type th:not(:first-of-type) {
+   background-color: transparent;
+   color: black;
+}
 
 
 
